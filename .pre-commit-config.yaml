@@ -34,13 +34,13 @@ repos:
       - id: check-yaml
 
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.13.15
+    rev: 0.14.0
     hooks:
       - id: uv-lock
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
     # Ruff version.
-    rev: v0.17.7
+    rev: v0.17.8
     hooks:
       # Run the linter.
       - id: ruff-check
@@ -49,14 +49,14 @@ repos:
       - id: ruff-format
 
   - repo: https://github.com/gitguardian/ggshield
-    rev: v1.58.0rc1
+    rev: v1.58.0rc3
     hooks:
       - id: ggshield
         language_version: python3
         stages: [pre-commit]
 
   - repo: https://github.com/renovatebot/pre-commit-hooks
-    rev: 45.35.0
+    rev: 45.47.1
     hooks:
       - id: renovate-config-validator
         args: [--strict]
