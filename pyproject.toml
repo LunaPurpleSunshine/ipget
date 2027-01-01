@@ -12,7 +12,7 @@ classifiers = [
 
 dependencies = [
     "discord-webhook ==1.4.1",
-    "pg8000 ==1.31.5",
+    "pg8000 ==1.31.8",
     "pydantic-settings ==2.16.1",
     "pymysql ==1.2.3",
     "requests ==2.34.2",
