@@ -14,7 +14,7 @@ dependencies = [
     "discord-webhook ==1.4.1",
     "pg8000 ==1.31.8",
     "pydantic-settings ==2.16.1",
-    "pymysql ==1.2.3",
+    "pymysql ==1.2.4",
     "requests ==2.34.2",
     "sqlalchemy ==2.1.10",
 ]
