@@ -11,7 +11,7 @@ on:
 
 env:
   # renovate: datasource=github-releases depName=uv packageName=astral-sh/uv
-  UV_VERSION: "0.13.5"
+  UV_VERSION: "0.14.0"
 
 # Cancel superseded runs on the same PR; pushes to master always run.
 concurrency:
