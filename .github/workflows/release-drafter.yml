@@ -27,7 +27,7 @@ jobs:
     steps:
       - name: Create Draft Release
         id: create_release
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
         with:
           commitish: master
 
